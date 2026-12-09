@@ -1,0 +1,5 @@
+lean/.lake/
+*.aux
+*.log
+*.out
+.DS_Store

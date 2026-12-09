@@ -2,7 +2,7 @@
 
 Qian Peng and Peiwei Wu · 9 December 2026
 
-[Manuscript (PDF)](paper/universal_linear_hereditary_ekr.pdf) · [LaTeX source](paper/universal_linear_hereditary_ekr.tex) · [Exact verifier](scripts/verify_hereditary_ekr.py) · [Verification results](verification/verification_summary.json)
+[Manuscript (PDF)](paper/universal_linear_hereditary_ekr.pdf) · [LaTeX source](paper/universal_linear_hereditary_ekr.tex) · [Lean 4 formalization](lean/) · [Exact verifier](scripts/verify_hereditary_ekr.py) · [Verification results](verification/verification_summary.json)
 
 Let $\mathcal D$ be a finite hereditary family of nonempty support, let $\mu$ be its minimum facet size, and let $\mathcal F$ be the union of its levels with ranks in a nonempty set $J$ of positive integers. Write $r=\max J$, let $\Delta=\max_x|\mathcal F_x|$ be the size of a largest star, and let $\mathrm{div}(\mathcal I)$ be the minimum number of members of $\mathcal I$ outside a single star.
 
@@ -17,17 +17,28 @@ The proof adds a rank above the selected levels, retaining there exactly the sup
 
 Borg's single-level and selected-level formulations are Conjectures 1.7 and 2.6, respectively. Kupavskii's Theorem 1 gives a sufficient $O(r\log(2r))$ single-level bound for ordinary intersection and also treats $t$-intersection. [Borg (2009)](https://doi.org/10.1112/jlms/jdn062) · [Kupavskii](https://arxiv.org/abs/2311.02246) · [Ellis–Filmus–Friedgut](https://arxiv.org/abs/2609.28404)
 
+## Lean 4 formalization
+
+The `lean/` directory contains a complete Lean 4.35 / Mathlib formalization (`7,890` lines across 10 files) of all eleven numbered results in the manuscript (`Lemma 2.1`, `Lemmas 3.1–3.2`, `Theorem 1.1`, `Corollaries 1.2, 3.3, 3.4`, `Propositions 4.1–4.3`, and `Proposition 5.1`), with a pure-Mathlib definitional `rfl` spec-gate (`lean/HereditaryEKR/SpecGate.lean` and `lean/HereditaryEKR/Audit.lean`).
+
+- Zero `sorry`, `admit`, custom axioms, `native_decide`, or `unsafe` escape hatches.
+- `#print axioms` depends strictly on `[propext, Classical.choice, Quot.sound]`.
+- Verified end-to-end by `lake --wfail build HereditaryEKR`, `leanchecker` (`--from-export` and `--fresh`), `leanchecker-paranoid`, and `nanoda_bin` (30,519 declarations checked with zero errors).
+
+See [lean/README.md](lean/README.md) for module details and replay commands.
+
 ## Build and verify
 
-From the repository root, use Tectonic and Python 3.8 or later.
+From the repository root, use Tectonic, Python 3.8 or later, and Lean 4.35 (`lean/lean-toolchain`).
 
 ```sh
 SOURCE_DATE_EPOCH=1796774400 tectonic paper/universal_linear_hereditary_ekr.tex
 OMP_NUM_THREADS=1 PYTHONHASHSEED=17 python3 scripts/verify_hereditary_ekr.py
+(cd lean && python3 check_lean.py --fresh)
 shasum -a 256 -c SHA256SUMS.txt
 ```
 
-The PDF in the manifest was built with Tectonic 0.17.0 and its cached TeX bundle. Different TeX bundles can produce different PDF hashes. To compare verifier output across hash seeds, run
+The PDF in the manifest was built with Tectonic 0.17.0 and its cached TeX bundle. Different TeX bundles can produce different PDF hashes. To compare Python verifier output across hash seeds, run
 
 ```sh
 snapshot=$(mktemp)
@@ -37,4 +48,4 @@ cmp "$snapshot" verification/verification_summary.json
 rm "$snapshot"
 ```
 
-The verifier uses standard-library rational and integer arithmetic. Polynomial identities certify the scalar comparisons for unrestricted parameters. Finite checks include every odd Boolean sign on up to five coordinates, all downsets on up to four coordinates against every monotone self-dual sign there, sampled pure and non-pure complexes, exhaustive rank-two examples, exact Walsh transforms, and the actual color classes for ranks two through eight. The all-ranks combinatorial proofs are in the manuscript.
+The Python verifier uses standard-library rational and integer arithmetic for polynomial certificates and finite sanity checks; the Lean 4 suite under `lean/` formally verifies all unrestricted-rank theorems in the manuscript.

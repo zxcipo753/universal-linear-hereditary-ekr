@@ -616,19 +616,25 @@ the nonzero subspaces can occur on disjoint faces, so this support cannot
 supply the family of disjoint witnesses in \eqref{eq:miss}. The projection-packing bound on an arbitrary level remains open.
 
 \paragraph{Verification.}
-The accompanying Python program checks the parameter inequalities in rational
-arithmetic, including their polynomial certificates. Finite checks cover
-downsets, integer Walsh transforms, the local obstruction and the cycle
-colorings. The proofs for unrestricted ranks are analytic.
+An accompanying Python script checks the rational parameter inequalities,
+polynomial certificates, downsets, Walsh transforms, local obstructions, and cycle colorings.
+
+\paragraph{Lean~4 formalization.}
+All eleven numbered results are formalized unconditionally in Lean~4.35 with
+Mathlib under \texttt{lean/} via an \texttt{rfl} specification gate on
+\texttt{Finset} and \texttt{SimpleGraph} (no \texttt{sorry}, custom axioms,
+or \texttt{native\_decide}; standard axioms only), passing
+\texttt{lake --wfail build}, \texttt{leanchecker} (\texttt{--fresh}),
+\texttt{leanchecker-paranoid}, and \texttt{nanoda\_bin}.
 
 \paragraph{Author contributions and use of AI.}
 Qian Peng and Peiwei Wu conceived the research program, posed the problem,
 directed the proof strategy, and take responsibility for the content of the
 paper. AI assistants (Codex and Antigravity) contributed to proof exploration,
-verification scripting, and manuscript drafting.
+verification scripting, Lean~4 formalization, and manuscript drafting.
 
 \begin{thebibliography}{99}
-\small\setlength{\itemsep}{1.8pt plus .5pt minus .3pt}
+\small\setlength{\itemsep}{0.5pt plus .3pt minus .2pt}
 \bibitem{borg} P. Borg, \doi{10.1112/jlms/jdn062}{Extremal $t$-intersecting
 sub-families of hereditary families}, \emph{J. Lond. Math. Soc.} (2)
 \textbf{79} (2009), no.~1, 167--185.

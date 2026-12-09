@@ -1,0 +1,101 @@
+{
+  "title": "A universal linear threshold for hereditary Erdős–Ko–Rado theorems",
+  "resource_type": {
+    "id": "publication-preprint"
+  },
+  "publication_date": "2026-12-09",
+  "version": "1.0.0",
+  "publisher": "Zenodo",
+  "creators": [
+    {
+      "person_or_org": {
+        "type": "personal",
+        "given_name": "Qian",
+        "family_name": "Peng",
+        "identifiers": [
+          {
+            "scheme": "orcid",
+            "identifier": "0009-0009-2486-2485"
+          }
+        ]
+      },
+      "affiliations": []
+    },
+    {
+      "person_or_org": {
+        "type": "personal",
+        "given_name": "Peiwei",
+        "family_name": "Wu",
+        "identifiers": [
+          {
+            "scheme": "orcid",
+            "identifier": "0009-0008-3096-1669"
+          }
+        ]
+      },
+      "affiliations": []
+    }
+  ],
+  "contributors": [
+    {
+      "person_or_org": {
+        "type": "personal",
+        "given_name": "Qian",
+        "family_name": "Peng",
+        "identifiers": [
+          {
+            "scheme": "orcid",
+            "identifier": "0009-0009-2486-2485"
+          }
+        ]
+      },
+      "affiliations": [],
+      "role": {
+        "id": "contactperson"
+      }
+    }
+  ],
+  "description": "Let D be a finite hereditary family of nonempty support whose smallest inclusion-maximal member has size mu. If mu >= (2 + sqrt(2))r, then the largest intersecting subfamilies of any union of levels of D with largest rank r are precisely its largest full stars. This establishes a universal linear threshold for Borg's hereditary Erdős–Ko–Rado conjectures and the Holroyd–Talbot conjecture on independent sets of arbitrary finite graphs. For every fixed c > 2 + sqrt(2) and mu >= cr, the deficit from a largest star bounds the diversity with explicit positive coefficient k(c) = (2c - 3)(c^2 - 4c + 2) / (3(c - 1)^2) and yields a Hilton–Milner type bound (giving 4/75 and 4/79 at c = 7/2). For the full truncation through rank r >= 2, the sharp universal threshold for strictness is mu >= r + 2. The proof applies the full-downset theorem to an auxiliary complex retaining at rank r + 1 all faces containing a member of the competitor, balancing off-star extensions against witnessed omissions. A local obstruction and an exact Lovász-number calculation on every middle level of a five-facet cycle are also established.",
+  "subjects": [
+    {
+      "subject": "Extremal set theory"
+    },
+    {
+      "subject": "Hereditary families"
+    },
+    {
+      "subject": "Erdős–Ko–Rado theorems"
+    },
+    {
+      "subject": "Holroyd–Talbot conjecture"
+    },
+    {
+      "subject": "Independent sets"
+    },
+    {
+      "subject": "Diversity"
+    },
+    {
+      "subject": "Lovász number"
+    },
+    {
+      "subject": "05D05"
+    },
+    {
+      "subject": "05C69"
+    }
+  ],
+  "languages": [
+    {
+      "id": "eng"
+    }
+  ],
+  "rights": [
+    {
+      "id": "cc-by-4.0"
+    },
+    {
+      "id": "mit"
+    }
+  ]
+}

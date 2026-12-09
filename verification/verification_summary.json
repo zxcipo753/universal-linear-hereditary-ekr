@@ -1,0 +1,98 @@
+{
+  "arithmetic": "integers, rational numbers, and rational polynomial identities",
+  "certificates": [
+    "positive extension and witness denominators",
+    "positive upper extension count",
+    "off-star ratio p0 <= 1/(c-1)",
+    "witness ratio u < 1/(c-2)",
+    "normalized witness ratio u/e < v/(c-1)",
+    "minimum-facet denominator expansion",
+    "lower bound on e for every r >= 2",
+    "distance one uses z^2 >= 2",
+    "distance at least two uses z(z^2-2)+(z-1)",
+    "v/p > 1",
+    "threshold comparison with one",
+    "stability coefficient after clearing denominators",
+    "rank selection product",
+    "product of the two geometric bounds",
+    "finite geometric tail has positive ratio",
+    "full truncation has an upper extension at mu >= r+2",
+    "off-star adjacent ratios increase with rank",
+    "witnessed adjacent ratios increase with rank",
+    "truncated-star adjacent ratios increase with rank",
+    "finite gate after substituting its coefficient",
+    "combination of the two witness deficit inequalities",
+    "exact triple collision factor",
+    "triple swap ratio a <= 1",
+    "triple factor increases up to the middle rank",
+    "sharp pair swap after rearrangement",
+    "derivative share b/(1+b) after clearing denominators",
+    "discounted deletion trace",
+    "deletion mass outside the center",
+    "cosine chord and turning point",
+    "4/75 diversity and 4/79 witness deficit"
+  ],
+  "counts": {
+    "auxiliary_maximum_centers": 6434,
+    "centered_integer_walsh_checks": 196,
+    "competitors_in_linear_range": 4627,
+    "cycle_faces_colored": 87870,
+    "downsets_on_one_to_four_coordinates": 197,
+    "exact_rank_selection_parameters": 4082,
+    "exhaustive_downset_trace_pairs": 2111,
+    "exhaustively_enumerated_rank_two_families": 4560,
+    "full_truncation_center_checks": 3843,
+    "intersecting_competitors": 4955,
+    "large_rank_one_witness_instances": 28,
+    "local_obstruction_scalings": 12,
+    "marked_triples": 897,
+    "monotone_odd_sign_functions": 100,
+    "odd_sign_functions": 65814,
+    "positive_witness_deficits": 827,
+    "sharp_truncation_boundary_pairs": 7,
+    "structured_and_sampled_complexes": 15
+  },
+  "diversity_at_7_over_2": "4/75",
+  "five_facet_cycle": [
+    {
+      "colors": 6,
+      "faces": 30,
+      "rank": 2
+    },
+    {
+      "colors": 20,
+      "faces": 100,
+      "rank": 3
+    },
+    {
+      "colors": 70,
+      "faces": 350,
+      "rank": 4
+    },
+    {
+      "colors": 252,
+      "faces": 1260,
+      "rank": 5
+    },
+    {
+      "colors": 924,
+      "faces": 4620,
+      "rank": 6
+    },
+    {
+      "colors": 3432,
+      "faces": 17160,
+      "rank": 7
+    },
+    {
+      "colors": 12870,
+      "faces": 64350,
+      "rank": 8
+    }
+  ],
+  "nonstar_coefficient_at_7_over_2": "4/79",
+  "scope": "Symbolic checks cover the scalar parameter inequalities. General set-family statements are proved analytically; enumerations are finite.",
+  "sharp_full_truncation_threshold": "r + 2 for r >= 2",
+  "status": "passed",
+  "threshold": "2 + sqrt(2)"
+}

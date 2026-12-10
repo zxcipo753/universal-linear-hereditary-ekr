@@ -3,8 +3,8 @@
   "resource_type": {
     "id": "publication-preprint"
   },
-  "publication_date": "2026-12-09",
-  "version": "2.0.0",
+  "publication_date": "2026-12-10",
+  "version": "2.1.0",
   "publisher": "Zenodo",
   "creators": [
     {
@@ -55,7 +55,7 @@
       }
     }
   ],
-  "description": "Let D be a finite hereditary family of nonempty support whose smallest inclusion-maximal member has size mu. If mu >= (2 + sqrt(2))r, then the largest intersecting subfamilies of any union of levels of D with largest rank r are precisely its largest full stars. This establishes a universal linear threshold for Borg's hereditary Erdős–Ko–Rado conjectures and the Holroyd–Talbot conjecture on independent sets of arbitrary finite graphs. For every fixed c > 2 + sqrt(2) and mu >= cr, the deficit from a largest star bounds the diversity with explicit positive coefficient k(c) = (2c - 3)(c^2 - 4c + 2) / (3(c - 1)^2) and yields a Hilton–Milner type bound (giving 4/75 and 4/79 at c = 7/2). For the full truncation through rank r >= 2, the sharp universal threshold for strictness is mu >= r + 2. The proof applies the full-downset theorem to an auxiliary complex retaining at rank r + 1 all faces containing a member of the competitor, balancing off-star extensions against witnessed omissions. A local obstruction and an exact Lovász-number calculation on every middle level of a five-facet cycle are also established.",
+  "description": "For a single level of rank r in a finite hereditary family, Yongjiang Wu (December 1, 2026) proved the star bound and characterized equality whenever the minimum facet size μ satisfies μ ≥ 3r. For an arbitrary union of positive levels with largest rank r, this paper proves that the largest intersecting families are precisely the largest stars when μ ≥ (2 + √2)r. An auxiliary downset selects one center across all chosen ranks. For r ≥ 2 and μ ≥ cr with c > 2 + √2, the deficit from a largest star bounds the diversity with coefficient k(c) = (2c − 3)(c² − 4c + 2)/(3(c − 1)²). A finite-rank estimate gives a positive coefficient even at c = 2 + √2. At c = 7/2 the diversity coefficient is 4/75, and the corresponding Hilton–Milner type deficit has coefficient 4/79. For full truncations through rank r ≥ 2 the sharp threshold for strictness is μ ≥ r + 2. Further results exhibit an obstruction at a point of maximum degree in the intersecting family, bound collision counts on the discrete cube and use derivative variance to control deletions, and determine the Lovász number on the middle level of every five-facet cycle of the stated form.",
   "subjects": [
     {
       "subject": "Extremal set theory"

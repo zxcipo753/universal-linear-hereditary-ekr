@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite the manuscript when using these results."
 title: "A universal linear threshold for hereditary Erdős–Ko–Rado theorems"
-version: "2.0.0"
-date-released: "2026-12-09"
+version: "2.1.0"
+date-released: "2026-12-10"
 authors: &authors
   - family-names: Peng
     given-names: Qian
@@ -21,7 +21,7 @@ preferred-citation:
   title: "A universal linear threshold for hereditary Erdős–Ko–Rado theorems"
   authors: *authors
   year: 2026
-  version: "2.0.0"
+  version: "2.1.0"
 license: MIT
 keywords:
   - hereditary families

@@ -26,31 +26,31 @@
 \setlength{\emergencystretch}{1em}
 \raggedbottom
 \title{A universal linear threshold for hereditary\\ Erd\H{o}s--Ko--Rado theorems}
-\author{Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.
- ORCID \href{https://orcid.org/0009-0009-2486-2485}{0009-0009-2486-2485}.}
- \qquad Peiwei Wu\thanks{ORCID \href{https://orcid.org/0009-0008-3096-1669}{0009-0008-3096-1669}.}}
-\date{December 9, 2026}
+\author{Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.}
+ \qquad Peiwei Wu}
+\date{December 10, 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Let $\D$ be a finite hereditary family whose smallest maximal member has size
-$\mu$. If $\mu\ge(2+\sqrt2)r$, the largest intersecting subfamilies of any
-union of levels with largest rank $r$ are precisely its largest stars.
-This gives a linear sufficient threshold for the conjectures of Borg and of
-Holroyd and Talbot. For each fixed $c>2+\sqrt2$, the deficit from a largest
-star bounds the diversity with an explicit positive coefficient when $\mu\ge cr$.
-For the full truncation through rank $r\ge2$ the sharp threshold for strictness
-is $r+2$. We apply the full-downset theorem to an auxiliary complex in which the faces of
-rank $r+1$ contain a member of the competitor. Counting extensions at that rank
-balances the lower faces that have a disjoint witness. We also determine the
-Lov\'asz number on every middle level of a cycle of five simplices.
+Let $\mu$ be the smallest facet size of a finite hereditary family.
+For a single level of rank $r$, Yongjiang Wu (December 1, 2026) proved that
+the largest intersecting families are precisely the largest stars when $\mu\ge3r$.
+For an arbitrary union of positive levels with largest rank $r$, we prove
+the same conclusion when $\mu\ge(2+\sqrt2)r$. One application of the downset
+theorem selects a common center across the chosen levels. For $r\ge2$ and
+$\mu\ge cr$ with $c>2+\sqrt2$, we give an explicit bound on diversity in
+terms of the deficit from a largest star, and a Hilton--Milner type deficit
+for families with no common point. For the full truncation through rank
+$r\ge2$, the sharp threshold for strictness is $\mu\ge r+2$. We also give
+Boolean collision and derivative bounds and determine the Lov\'asz number
+on the middle level of a cycle of five simplices.
 \end{abstract}
 
 \section{Hereditary families and stars}
 Let $\D$ be a finite family closed under taking subsets. Its ground set is its
 support $V=\bigcup\D$, its facets are its inclusion-maximal members, and
 $\mu=\mu(\D)$ is the minimum cardinality of a facet. Write $\D^j$ for the
-$j$th level. Given a nonempty set $J$ of positive integers, put
+$j$th level. Given a finite nonempty set $J$ of positive integers, put
 \[
  r=\max J,\qquad \F=\bigcup_{j\in J}\D^j,\qquad
  \F_x=\{A\in\F:x\in A\},\qquad \Delta=\max_{x\in V}|\F_x|.
@@ -59,7 +59,7 @@ A family $\I$ is intersecting if $A\cap B\ne\varnothing$ for all
 $A,B\in\I$, including $A=B$. Its diversity is
 $\Div(\I)=\min_{x\in V}|\I\setminus\I_x|$. Throughout our theorems $V$
 is nonempty. On empty support all positive levels and their unique subfamily
-are empty. The numerical maximum is then zero, with no center to designate.
+are empty. The largest intersecting family then has size zero.
 
 \begin{theorem}\label{thm:main}
 Put $\cd=2+\sqrt2$. If $\mu\ge\cd r$, every intersecting $\I\subseteq\F$
@@ -75,7 +75,7 @@ positive coefficient depending on $r$ and $\mu$, given in
 \eqref{eq:finitegate}.
 \end{theorem}
 
-For example, at $\mu\ge7r/2$ the coefficient is $4/75$. Thus an intersecting
+For example, when $r\ge2$ and $\mu\ge7r/2$ the coefficient is $4/75$. Thus an intersecting
 family of size at least $(1-\eta)\Delta$ has at most $75\eta\Delta/4$
 members outside a single star. Neither purity nor an assumption on the
 intersection pattern of the facets enters the theorem.
@@ -91,39 +91,44 @@ The independent sets form a hereditary family with exactly the stated facets.
 \end{proof}
 
 The classical theorem of Erd\H{o}s, Ko and Rado concerns a level of a single
-simplex \cite{ekr}. Holroyd and Talbot conjectured the graph statement at
-$\mu\ge2r$, with strictness for $\mu>2r$ \cite{ht}.
-Borg's Conjecture 1.7 gives the corresponding single-level statement for
-arbitrary hereditary families. His Conjecture 2.6 treats unions of levels
-and $t$-intersection, predicting strictness also at the boundary for a union
-other than the top level alone \cite{borg}. For ordinary intersection our
-theorem establishes the asserted extremizers in the range $\mu\ge\cd r$.
-The full simplex on $2r-1$ points shows that the order of this threshold is
-necessary. At $2r$, the $r$-sets avoiding a specified point attain the star
-bound and have empty total intersection when $r\ge2$.
+simplex \cite{ekr}. Holroyd and Talbot conjectured the star bound for
+independent $r$-sets when $\mu\ge2r$, with strictness for $2<r<\mu/2$
+\cite{ht}. Borg's Conjecture~1.7 asks for the bound on a
+single level of any hereditary family, with strictness for $\mu>2r$.
+His Conjecture~2.6 treats unions of levels and $t$-intersection. For
+$t=1$ it also predicts strictness at $\mu=2r$ whenever $J\ne\{r\}$
+\cite{borg}. For $r\ge2$, all $r$-sets on $2r-1$ points intersect and
+outnumber a star. On $2r$ points the $r$-sets avoiding one point tie a
+largest star and have empty total intersection.
 
-Borg's Theorem 2.1 gave a polynomial sufficient bound for selected levels,
-cubic in $r$ for $t=1$. For a single level, Kupavskii's Theorem 1 gives
-optimal stars and stability for $t$-intersection under the simultaneous bounds
+For selected levels, Borg's Theorem~2.1 gives a sufficient bound cubic
+in $r$ for $t=1$ \cite{borg}. On a single level, Kupavskii's spread
+approximation gives optimal stars and stability for $t$-intersection when
 $\mu\ge2^{13}r\log_2(2r)$ and
-$\mu\ge2^{19}tr(\log_2(\mu/r))^2$ \cite{kup}.
-For $t=1$ it suffices to take the facet-size lower bound in that theorem
-to be $K r\log_2(2r)$ for a large absolute $K$, since
-$z/(\log_2 z)^2$ tends to infinity. The present linear bound applies to
-all choices of ranks for ordinary intersection. In the graph setting,
-Hurlbert and Kamat proved the weak bound for chordal graphs with an isolated vertex \cite{hk},
-and Frankl and Hurlbert obtained bounds involving order and sparsity
-\cite{fh}. Bulavka and Woodroofe proved strict results for near-cones under
-a depth hypothesis \cite{bw}. Hurlbert surveys the graph problem \cite{survey}.
+$\mu\ge2^{19}tr(\log_2(\mu/r))^2$ \cite[Theorem~1]{kup}.
+For $t=1$ these hypotheses hold for $\mu\ge Kr\log_2(2r)$ with a
+sufficiently large absolute $K$. Yongjiang Wu's preprint of December~1,
+2026 proves the size bound and strictness for every $r\ge1$ at the sharper
+single-level threshold $\mu\ge3r$, both for hereditary families and for
+independent sets \cite[Theorem~1.2 and Corollary~1.3]{wu}. Wu combines a
+weighted version of the spectral inequality of Ellis, Filmus and Friedgut
+with cross-intersection probability estimates on links and deletions.
+For graph-specific bounds see Hurlbert and Kamat on chordal graphs with an
+isolated vertex \cite{hk}, Frankl and Hurlbert on sparse graphs \cite{fh},
+and Hurlbert's survey \cite{survey}. Bulavka and Woodroofe prove strictness
+for near-cones under a depth hypothesis \cite{bw}.
 
 Chv\'atal's conjecture concerns the entire downset \cite{chvatal}.
 Chang, Liu and Liu proved it by a correlation inequality \cite{cll}.
 Keevash proved Kahn's flow conjecture \cite{keevash}, and Ellis, Filmus
 and Friedgut gave a Fourier proof of the downset theorem and its
 projection-packing analogue \cite{eff}. A single level generally fails to
-be a downset. Moreover the largest stars at different ranks can have different
-centers. Our auxiliary downset depends on the competing family, which allows
-one application of the downset theorem to select a center for the whole union.
+be a downset. Even knowing the optimum at each rank leaves a difficulty
+for a union. Summing the separate maxima can overestimate the size of
+every star if their centers differ. We adjoin one rank determined by
+the competitor. Applying the downset theorem once then gives one center
+for all ranks in $J$. The same count yields the finite-rank diversity
+estimate \eqref{eq:finitegate} and the deficit in Corollary~\ref{cor:hm}.
 
 \section{The downset inequality}
 We include the trace argument of Ellis, Filmus and Friedgut \cite[\S2]{eff}.
@@ -152,9 +157,9 @@ Fourier support $2^{V\setminus A}$, as it is the product of
 $(1+\chi_i)/2$ over $i\notin A$. On this support $h=-1$ by self-duality
 and monotonicity. The Fourier support of $\chi_Vp_A$ consists of supersets
 of $A$, where $h=1$. Both functions vanish off $L$, so they give eigenvectors
-of the principal submatrix $H_L$ of respective signs $-1$ and $1$. Within
-each sign the rows $U\cap L$ give a triangular matrix in size order with
-nonzero diagonal. The sum of squared eigenvalues of $H_L$ is therefore at
+of the principal submatrix $H_L$ of respective signs $-1$ and $1$. For each sign, restricting these vectors to the coordinates in $U\cap L$
+gives a triangular matrix in size order with nonzero diagonal, since
+$p_A(B)\ne0$ exactly when $B\subseteq A$. The sum of squared eigenvalues of $H_L$ is therefore at
 least $2|U\cap L|$. Its squared entries sum to
 $\sum_T N_L(T)\widehat h(T)^2$, proving the first bound.
 
@@ -170,13 +175,12 @@ both members of a complementary pair. This supplies the required $U$.
 \end{proof}
 
 \section{An auxiliary rank and the proof of the threshold}
-At a prescribed point $x$, off-star members can outnumber the omitted members
-of its star even when $x$ has highest degree in the competitor
-(Proposition~\ref{prop:local}). In the centered completion every missing star face has a disjoint
-witness, and the variance of the Boolean derivative measures the Fourier mass
-forced by the center (Section~\ref{sec:fourier}). We select the center on a
-downset with one extra rank, where all retained faces meet the competitor,
-and compare off-star extensions directly with the witnessed omissions.
+Even at a point of highest degree in the competitor, off-star members
+can outnumber omissions from that star (Proposition~\ref{prop:local}).
+We select the center on a downset with one extra rank. Every retained
+face at this new rank contains a member of the competitor, so it meets
+every member. This supplies extra off-star extensions without introducing
+new omissions at that rank.
 
 \begin{lemma}\label{lem:gate}
 Suppose $r\ge2$ and $\mu\ge2r$. For an intersecting $\I\subseteq\F$, put
@@ -218,8 +222,7 @@ $|L_x\setminus U|$, respectively.
 
 Each face counted by $P_j$ lies in a facet of size at least $\mu$.
 It has at least $\mu-j-1$ extensions avoiding $x$, all admitted. Each upper
-face has at most $j+1$ predecessors. For a face counted by $M_j$ choose a
-disjoint $W\in\B$ and a containing facet. Adding any facet vertex outside
+face has at most $j+1$ predecessors. For a face counted by $M_j$, choose a facet containing the face and a disjoint witness $W\in\B$. Adding any facet vertex outside
 the face and $W$ preserves this witness. Each resulting face has at most $j$
 predecessors through $x$. Hence
 \begin{align}
@@ -246,9 +249,9 @@ $r+1$ contributes to the auxiliary downset. On the right, a disjoint witness
 persists up to rank $r$.}\label{fig:extensions}
 \end{figure}
 
-For $j<r$, the successive ratios bounding $P_j/P_{j+1}$ and
-$M_j/M_{j+1}$ in these inequalities are at most $p_0$ and $u$,
-respectively, understood as inequalities without division by the counts.
+For $1\le j<r$ the denominators $\mu-j-1$ and $\mu-r-j$ are
+positive. Thus $P_j\le p_0 P_{j+1}$ and $M_j\le uM_{j+1}$, including
+when either upper count vanishes.
 In particular $B\le\sum_{j\in J}P_j\le A_J P_r$ and $P_{r+1}\ge eP_r$.
 Write $M_J=\sum_{j\in J}M_j$. Since $r\in J$,
 $\sum_{j\notin J,\,1\le j\le r}M_j\le V_JM_r\le V_JM_J$.
@@ -257,9 +260,9 @@ Substitution in \eqref{eq:balance} gives
  (1+e/A_J)B\le(1+V_J)M_J,\qquad
  M_J\le|\F_x|-|\I_x|.
 \]
-The second inequality uses $\I\subseteq U$. Subtracting $B$ yields
+Since $\I\subseteq U$ and $A_J\ge1$, rearranging gives
 \eqref{eq:finitegate}. Keeping the individual ratios in
-\eqref{eq:up}--\eqref{eq:miss} proves the same estimate with the smaller
+\eqref{eq:up}--\eqref{eq:miss} proves the same estimate with the following, possibly smaller,
 parameters
 \begin{equation}\label{eq:binomial}
  A_J'=\sum_{j\in J}\frac{\binom{\mu-1}{j}}{\binom{\mu-1}{r}},
@@ -289,7 +292,7 @@ whereas its numerator is $r^2-1$. Thus $u^d/e<v^d/(c-1)$ for every
 integer $d\ge1$.
 
 Let $H=\{r-j:j\in J,\ j<r\}$, $a=\sum_{d\in H}p^d$ and
-$b=\sum_{d\in H}v^d$. We claim $(1+a)(h-b)\le h$.
+$b=\sum_{d\in H}v^d$. We claim $(1+a)(h-b)\le h$, with equality if $H=\varnothing$.
 If $1\in H$, its contribution to $(1+a)b$ is at least
 $(1+p)v\ge hp$, since the last inequality is equivalent to
 $c^2-4c+2\ge0$. For every $d\ge2$ one has $v^d\ge hp^d$.
@@ -299,7 +302,7 @@ Summing gives $(1+a)b\ge ha$, as claimed. Consequently
 \[
  A_J\le1+a,\qquad V_J/e<(h-b)/(c-1),
 \]
-where the unused geometric tail is positive even if all lower ranks are
+where the geometric tail starting at $d=r$ is positive even if all lower ranks are
 selected. This proves \eqref{eq:product}. Finally
 \[
  A_J(1+V_J)\le\frac{1+h}{1-p}=\frac{c-1}{c-3},
@@ -311,11 +314,13 @@ $e(1-A_JV_J/e)/(A_J(1+V_J))$ proves the asserted bound.
 
 \begin{proof}[Proof of Theorem~\ref{thm:main}]
 For $r\ge2$ the two lemmas show that $|\F_x|-|\I|$ is at least a strictly
-positive multiple of $|\I\setminus\I_x|$. As $|\F_x|\le\Delta$, this gives
-the bound and forces an extremizer to be the entire star at $x$.
+positive multiple of $|\I\setminus\I_x|$, even at $c=\cd$ by the strict
+product bound \eqref{eq:product}. Thus $|\I|\le|\F_x|\le\Delta$. Equality with $\Delta$ forces $B=0$, so
+$\I\subseteq\F_x$ and $|\I|=|\F_x|=\Delta$.
 A largest star attains equality. The uniform estimate follows from
 Lemma~\ref{lem:discount} and $\Div(\I)\le|\I\setminus\I_x|$.
-For $r=1$ a nonempty intersecting family consists of a single singleton.
+For $r=1$, $J=\{1\}$ and every star has size one. An intersecting family
+is empty or consists of a single singleton.
 \end{proof}
 
 \begin{corollary}\label{cor:truncation}
@@ -323,11 +328,12 @@ For $r\ge2$ the full truncation $\D_{\le r}$ has only full stars as largest
 intersecting families whenever $\mu\ge r+2$. This threshold is sharp.
 \end{corollary}
 \begin{proof}
-Take $J=[r]$. Then $M_J$ contains the entire right side of
-\eqref{eq:balance}. The proof uses only \eqref{eq:up}, whose extension
-counts are positive for $j\le r$ when $\mu\ge r+2$. It gives
-$|\F_x|-|\I|\ge(e/A_J')B$ with $A_J'$ as in \eqref{eq:binomial}. Adding the empty face leaves every
-intersecting family unchanged.
+Take $J=[r]=\{1,\ldots,r\}$. The balance \eqref{eq:balance} uses only
+the downset property, so it still holds when $\mu\ge r+2$. Its right side
+is exactly $M_J$. All factors $\mu-j-1$ in \eqref{eq:up} are positive
+for $j\le r$. Iteration gives $B\le A_J'P_r$ and $P_{r+1}\ge eP_r$.
+Thus $|\F_x|-|\I|\ge(e/A_J')B$ with $e/A_J'>0$, proving strictness.
+The empty face cannot belong to an intersecting family.
 At $\mu=r+1$ take a simplex on $r+1$ points and admit all sets containing
 at least two of three designated points. Complementation selects one from
 each pair. Removing the full set leaves $2^r-1$ members, the size of a
@@ -335,7 +341,6 @@ truncated star, and the three designated pairs have empty total intersection.
 The weak bound follows from Lemma~\ref{lem:trace}.
 \end{proof}
 
-The distance-one inequality covers $J=\{r-1,r\}$.
 If $1\in J$, any singleton in $\I$ fixes its center. Families omitting
 all singletons are covered by the same count.
 For $J=\{r\}$ and $\mu/r\to c>3$
@@ -344,7 +349,7 @@ geometric sum. Their crossing occurs at $c=\cd$. This identifies the
 limiting constant of \eqref{eq:finitegate} on that level. The optimal
 universal EKR constant is a separate question.
 
-At rank two the conjectured boundary follows directly. Two intersecting
+At rank two the conjectured boundary follows directly. Two distinct intersecting
 edges $ab,ac$ force every edge avoiding $a$ to be $bc$. Its presence
 confines the family to the triangle. Otherwise all edges have a
 common point. A facet of size $\mu$ supplies a star of at least $\mu-1$
@@ -369,8 +374,10 @@ The covering number is the minimum size of a set meeting every member.
 For the center in Lemma~\ref{lem:gate}, choose $W\in\I$ avoiding $x$ and a
 facet containing $x$. At least $\mu-r-1$ of its other vertices avoid $W$.
 All faces through $x$ formed with these vertices miss $W$, so the displayed
-binomial sum is at most $M_J\le\Delta-|\I|+B$. Now
-$\Delta-|\I|\ge k(c)B$ by the same lemma.
+binomial sum is at most $M_J\le\Delta-|\I|+B$. Write $D_0=\Delta-|\I|$ and let $\kappa>0$ be the coefficient
+in \eqref{eq:finitegate}. Then $D_0\ge\kappa B$, so the sum is at most
+$D_0+B\le(1+1/\kappa)D_0$. Lemma~\ref{lem:discount} gives
+$\kappa\ge k(c)$ for $c>\cd$, and $k(7/2)=4/75$ gives $4/79$.
 \end{proof}
 In the simplex the Hilton--Milner theorem determines the exact largest
 nontrivial family \cite{hm}. Equation~\eqref{eq:hm} gives a deficit for an arbitrary host.
@@ -410,11 +417,10 @@ For the last assertion choose the other $r-1$ points outside the witness
 and $x$. The resulting ratio is at most $(1-r/(\mu-1))^{r-1}$, which
 also decays exponentially at this scaling.
 \end{proof}
-Deleting $x$ identifies the holes with those in level $r-1$ of its link.
-It is the auxiliary downset $L$ that selects the center in
-\eqref{eq:finitegate}. The proposition shows what can happen at a point
-maximizing degree within $\I$. The diversity inequality \eqref{eq:stability} always
-uses the global $\Delta$.
+Removing $x$ from an omitted star face leaves an $(r-1)$-subset of $F\setminus(R\cup\{x\})$.
+Thus a point of maximum degree in $\I$ may have too few omissions for
+the local bound \eqref{eq:finitegate}. Maximizing $|L_x|$ supplies the
+center used to prove \eqref{eq:stability}.
 
 The trace in Lemma~\ref{lem:trace} also gives quantitative information on
 the original truncation $K=\D_{\le r}$. We record the sharp triple count
@@ -435,11 +441,12 @@ is obtained by replacing $r$ by $k$ in $\gamma$.
 \end{proposition}
 \begin{proof}
 Count one-point extensions of a $k$-face through $i$ in a containing
-facet. This gives $(\mu-k)|\D_i^k|\le k|\D_i^{k+1}|$, and summation
-for $k<r$ gives the star estimate. The singleton flip pairs a face through
-$i$ with its deletion. Write $\D_{ij}^k$ for the faces containing both $i$ and $j$. For distinct $i,j$, replacing $j$ in a $k$-face
-through both by an unused facet vertex gives at least $\mu-k$ choices.
-An output has at most $k-1$ preimages. Thus
+facet. This gives $(\mu-k)|\D_i^k|\le k|\D_i^{k+1}|$. Since
+$k/(\mu-k)\le q$ for $1\le k<r$, summing yields $|K_i|-|\D_i^r|\le q|K_i|$. The singleton flip pairs each
+face through $i$ with its deletion. For distinct $i,j$, write $\D_{ij}^k$
+for the faces containing both points. Replacing $j$ in such a face by an
+unused facet vertex gives at least $\mu-k$ choices. Each output avoids
+$j$ and has at most $k-1$ preimages. Thus
 $(\mu-1)|\D_{ij}^k|\le(k-1)|\D_i^k|$, with equality on the simplex.
 
 Fix three points $Q\subseteq T$. In each colliding pair exactly one face
@@ -451,10 +458,11 @@ with $l$ points of $Q$. For $2\le k\le r$, two replacement counts give
 \]
 For the first count replace one of two marked points by a new vertex
 outside $Q$, giving at least $2(\mu-k-1)$ forward choices and at most
-$2(k-1)$ reverse choices. For the second, the counts are $3(\mu-k)$ and $k-2$.
-As $a\le1$, the ratio $(Y_2+Y_3)/(Y_1+2Y_2+3Y_3)$ increases with $Y_3$
-for fixed $Y_1,Y_2$. After putting $Y_3=bY_2$ it increases with
-$Y_2/Y_1$. If $Y_1=0$ all three counts vanish. Consequently
+$2(k-1)$ reverse choices. For the second, there are at least $3(\mu-k)$ forward choices and at most $k-2$ reverse choices.
+As $a\le1$, the ratio $(Y_2+Y_3)/(Y_1+2Y_2+3Y_3)$ is nondecreasing in $Y_3$
+for fixed $Y_1,Y_2$ whenever the denominator is positive, since
+$Y_2\le Y_1$. If $Y_1=0$ all three counts vanish. Otherwise substituting
+$Y_3=bY_2$ gives an increasing function of $Y_2/Y_1$. Consequently
 \[
  Y_2+Y_3\le\frac{\gamma_k}{3}\sum_{i\in Q}|\D_i^k|,\qquad
  \gamma_k=\frac{3a(1+b)}{1+2a+3ab}
@@ -462,7 +470,7 @@ $Y_2/Y_1$. If $Y_1=0$ all three counts vanish. Consequently
 \]
 Level one contributes zero. The factors in the numerator of
 $1-\gamma_k$ are nonnegative and decreasing, so $\gamma_k\le\gamma_r$.
-Sum over levels. On the simplex both replacements attain equality and,
+Summing gives $N_K(T)/2\le(\gamma_r/3)\sum_{i\in Q}|K_i|\le\gamma_r S$. On the simplex both replacements attain equality and,
 for $T=Q$, flipping the three points takes every heavier face to a smaller
 face in $K$. This gives the stated exact count.
 \end{proof}
@@ -482,13 +490,15 @@ coefficient has modulus greater than $1/2$. The cutoff $1/4$ is sharp.
 \end{proposition}
 \begin{proof}
 The derivative $(h|_{x=1}-h|_{x=0})/2$ is a zero-one function
-of mean $b$. Its nonconstant squared Fourier mass is its variance
+of mean $b$. Since its Fourier coefficient at $T\subseteq V\setminus\{x\}$ is $-\widehat h(T\cup\{x\})$, its nonconstant squared Fourier mass is its variance
 $b(1-b)$ and consists exactly of the mass of $h$ on sets of size at least
 three containing $x$. This proves \eqref{eq:deriv}. Apply
 \eqref{eq:trace} to $K$ with all faces through $x$ deleted. All flips
 involving $x$ vanish, and all other collision counts can only decrease.
 The singleton mass remaining is $t-\tau$ and the higher mass is
-$\tau-b(1-b)$. Proposition~\ref{prop:collisions} proves \eqref{eq:delete}.
+$\tau-b(1-b)$. Weighting these masses by $S$ and $\gamma S$,
+respectively, gives the first bound in \eqref{eq:delete}. The second uses
+$1-\gamma\ge0$ and $\tau\ge b(1-b)$.
 If $U_0$ is any increasing self-dual completion of $\I$, its section
 avoiding $x$ contains the upward closure of $\B$. For such a completion
 the singleton influence is one minus twice the density of this section.
@@ -515,8 +525,9 @@ Friedgut, Kalai and Naor \cite{fkn}.
 \section{A spectral equality at the middle level}
 Let $G$ be the disjointness graph on $\D^r$, with an edge for each pair
 of disjoint faces. Its independence number is the largest size of an
-intersecting family. The following example has minimum facet size exactly
-$2r$, with five facets arranged in a cycle.
+intersecting family. The following example has minimum facet size $2r$. Five distinct shared
+vertices $x_i$ join consecutive facets, and each private vertex belongs
+to just one facet.
 
 \begin{proposition}\label{prop:cycle}
 Let $r\ge2$ and $F_i=\{x_i,x_{i+1}\}\cup Y_i$ for $i\in\mathbb Z/5$,
@@ -544,7 +555,7 @@ $\Omega\setminus H_{i+1}$ for faces through $x_{i+1}$.
 The four membership cells (both, left only, right only, neither)
 have sizes $a,d-a,d-a,a$ in both the face set and the palette.
 An arbitrary bijection on each cell colors all faces in $F_i$.
-At a shared vertex the incident facets use complementary palettes.
+Each color occurs once per facet. At a shared vertex the incident facets use complementary palettes.
 Thus faces receiving the same color in different facets are disjoint.
 
 In the Gram formulation of $\vartheta(G)$ \cite{lovasz}, the vectors $v_A$
@@ -588,20 +599,23 @@ right endpoint. The private vertices belong to individual facets.}
 \end{figure}
 
 \section{Concluding remarks}
-The universal conjectures still ask for the range beginning at $2r$.
-The extension count \eqref{eq:up} and the witnessed count
-\eqref{eq:miss} act in opposite directions. Their limiting balance on
-one level explains where this proof loses the conjectured boundary.
+For ordinary intersection the conjectured universal boundary is $2r$.
+Wu reaches $3r$ on a single level \cite{wu}. For arbitrary selected
+levels, \eqref{eq:up} and \eqref{eq:miss} give a common center and a
+quantitative deficit, but the limiting balance in \eqref{eq:finitegate} already requires
+the ratio $\mu/r\ge2+\sqrt2$ on a single level. For full truncations there are no omitted
+ranks to charge, which accounts for the sharper $r+2$ in
+Corollary~\ref{cor:truncation}.
 
 For $t\ge2$, a self-dual increasing family on a nonempty cube cannot be
-$t$-intersecting. Along a chain from the empty set to $V$ choose a first
+$t$-intersecting. Along a maximal chain from the empty set to $V$ choose the first
 admitted set $A\cup\{x\}$. Since $A$ is omitted, $V\setminus A$ is
 admitted, and the two admitted sets intersect precisely in $\{x\}$. Thus the trace completion
 used here loses the required intersection condition even for a prescribed
 $t$-star. Kupavskii's $t$-intersecting estimate remains applicable in its
 own range.
 
-A projection packing assigns a subspace to each face, orthogonal subspaces
+In a finite-dimensional space of positive dimension, a projection packing assigns a subspace to each face, orthogonal subspaces
 to disjoint faces, and has value the sum of the dimensions divided by the
 ambient dimension. Ellis, Filmus and Friedgut proved the full-downset bound
 for these packings \cite[\S4]{eff}. On a union of levels, commuting
@@ -613,19 +627,31 @@ entries $2\mathbf1_{i\in A}-1$ for $1\le i\le m$. Its higher Fourier
 mass is zero, whereas each of its $m$ singleton coefficients has squared
 Hilbert--Schmidt norm $1/m$ for normalized trace. For a general packing
 the nonzero subspaces can occur on disjoint faces, so this support cannot
-supply the family of disjoint witnesses in \eqref{eq:miss}. The projection-packing bound on an arbitrary level remains open.
+supply the family of disjoint witnesses in \eqref{eq:miss}. The star bound
+for noncommuting projection packings on a general level in the conjectured
+range remains open.
+
+LaPierre \cite{lapierre} constructed downsets of bounded face size
+whose disjointness graphs on nonempty faces satisfy
+$\vartheta(G)\ge\vartheta'(G)>\alpha(G)$, even with Schrijver's
+entrywise nonnegativity constraint defining $\vartheta'$. These examples
+refute the weighted Hoffman Conjecture~H of Ellis, Filmus and Friedgut
+\cite[\S5]{eff}. Proposition~\ref{prop:cycle} gives an exact value on the
+middle level of the five-facet cycle, where $\alpha(G)=\vartheta(G)=\max_x|\D_x^r|$. Conjecture~I
+of \cite{eff}, on tightness of the inertia bound for downsets, remains open.
 
 \paragraph{Verification.}
-An accompanying Python script checks the rational parameter inequalities,
-polynomial certificates, downsets, Walsh transforms, local obstructions, and cycle colorings.
+The accompanying Python script checks the scalar inequalities by exact
+arithmetic. Its enumerations test the trace bound on downsets on up to
+four coordinates and the five-facet coloring in ranks two through eight.
 
 \paragraph{Lean~4 formalization.}
-All eleven numbered results are formalized unconditionally in Lean~4.35 with
-Mathlib under \texttt{lean/} via an \texttt{rfl} specification gate on
-\texttt{Finset} and \texttt{SimpleGraph} (no \texttt{sorry}, custom axioms,
-or \texttt{native\_decide}; standard axioms only), passing
-\texttt{lake --wfail build}, \texttt{leanchecker} (\texttt{--fresh}),
-\texttt{leanchecker-paranoid}, and \texttt{nanoda\_bin}.
+All eleven numbered results have machine-checked proofs in Lean~4 with
+Mathlib under \texttt{lean/}, linked to finite set-family and
+\texttt{SimpleGraph} specifications via a definitional \texttt{rfl} gate
+(no \texttt{sorry}, custom axioms, or \texttt{native\_decide}; standard
+axioms only). The proof of Theorem~\ref{thm:main} includes the finite-rank
+coefficient \eqref{eq:finitegate} and its strict positivity at $c=\cd$.
 
 \paragraph{Author contributions and use of AI.}
 Qian Peng and Peiwei Wu conceived the research program, posed the problem,
@@ -645,35 +671,43 @@ via a sharp correlation inequality, \arx{2609.19123}, 2026.
 \bibitem{chvatal} V. Chv\'atal, \doi{10.1007/BFb0066179}{Intersecting
 families of edges in hypergraphs having the hereditary property}, in
 \emph{Hypergraph Seminar}, Lecture Notes in Mathematics \textbf{411},
-Springer, Berlin, 1974, 61--66.
+Springer, Berlin--Heidelberg, 1974, 61--66.
 \bibitem{eff} D. Ellis, Y. Filmus and E. Friedgut, Chv\'atal's conjecture:
 a proof from The Book, \arx{2609.28404}, version 3, 2026.
 \bibitem{ekr} P. Erd\H{o}s, C. Ko and R. Rado,
 \doi{10.1093/qmath/12.1.313}{Intersection theorems for systems of finite sets},
-\emph{Quart. J. Math. Oxford} (2) \textbf{12} (1961), 313--320.
+\emph{Quart. J. Math. Oxford} (2) \textbf{12} (1961), no.~1, 313--320.
 \bibitem{fh} P. Frankl and G. Hurlbert,
 \doi{10.1016/j.disc.2023.113742}{On the Holroyd--Talbot conjecture for sparse
 graphs}, \emph{Discrete Math.} \textbf{347} (2024), no.~1, 113742.
-\bibitem{fkn} E. Friedgut, G. Kalai and A. Naor, Boolean functions whose
-Fourier transform is concentrated on the first two levels,
+\bibitem{fkn} E. Friedgut, G. Kalai and A. Naor,
+\doi{10.1016/S0196-8858(02)00024-6}{Boolean functions whose Fourier
+transform is concentrated on the first two levels},
 \emph{Adv. in Appl. Math.} \textbf{29} (2002), no.~3, 427--437.
 \bibitem{hm} A. J. W. Hilton and E. C. Milner,
 \doi{10.1093/qmath/18.1.369}{Some intersection theorems for systems of finite sets},
-\emph{Quart. J. Math. Oxford} (2) \textbf{18} (1967), 369--384.
-\bibitem{ht} F. C. Holroyd and J. Talbot,
-\href{https://arxiv.org/abs/math/0307073}{Graphs with the Erd\H{o}s--Ko--Rado
-property}, \emph{Discrete Math.} \textbf{293} (2005), no.~1--3, 165--176.
-\bibitem{survey} G. Hurlbert, A survey of the Holroyd--Talbot conjecture,
-\arx{2501.16144}, version 4, 2026.
-\bibitem{hk} G. Hurlbert and V. Kamat, Erd\H{o}s--Ko--Rado theorems for
-chordal graphs and trees, \emph{J. Combin. Theory Ser. A} \textbf{118}
+\emph{Quart. J. Math. Oxford} (2) \textbf{18} (1967), no.~1, 369--384.
+\bibitem{ht} F. Holroyd and J. Talbot,
+\doi{10.1016/j.disc.2004.08.028}{Graphs with the Erd\H{o}s--Ko--Rado
+property}, \emph{Discrete Math.} \textbf{293} (2005), no.~1--3, 165--176, \arx{math/0307073}.
+\bibitem{survey} G. Hurlbert,
+\doi{10.1007/978-3-032-18810-6_10}{A survey of the Holroyd--Talbot conjecture},
+in \emph{Sum(m)it280}, Bolyai Soc. Math. Stud. \textbf{32}, Springer, Cham,
+2026, 183--201, \arx{2501.16144v4}.
+\bibitem{hk} G. Hurlbert and V. Kamat,
+\doi{10.1016/j.jcta.2010.11.017}{Erd\H{o}s--Ko--Rado theorems for
+chordal graphs and trees}, \emph{J. Combin. Theory Ser. A} \textbf{118}
 (2011), no.~3, 829--841.
 \bibitem{keevash} P. Keevash, On Kahn's flow conjecture, \arx{2609.23595}, 2026.
 \bibitem{kup} A. Kupavskii, Intersection theorems for uniform subfamilies
 of hereditary families, accepted in \href{https://kupavskii.com/publications/}{\emph{Forum Math. Sigma}},
 preprint \arx{2311.02246} (2023).
+\bibitem{lapierre} D. LaPierre, Counterexamples to the spectral Chv\'atal conjecture H,
+\href{https://hexagonmath.org/2612.00756v1}{hexagon:2612.00756v1}, 2026.
 \bibitem{lovasz} L. Lov\'asz, \doi{10.1109/TIT.1979.1055985}{On the Shannon
 capacity of a graph}, \emph{IEEE Trans. Inform. Theory} \textbf{25} (1979),
 no.~1, 1--7.
+\bibitem{wu} Y. Wu, \href{https://wyj-math.pages.dev/papers/67251fe3-7f00-4542-85a3-03e167a1eea5}{A linear Erd\H{o}s--Ko--Rado theorem for hereditary families},
+preprint, December~1, 2026.
 \end{thebibliography}
 \end{document}
